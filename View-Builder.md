@@ -1,0 +1,1 @@
+View Builder is introduced in version 2.0 and most of the tool UI (Except for LogView) has been re-built on top of it.
