@@ -138,7 +138,7 @@ Normally, you can define default value of variable by define and assign it
 public float _backgroundTransparency = 1.0f;
 ```
 
-However, if the value is not pre-defined and can only obtain at runtime. You can init its default value in **InitDefaultVariableValue** function, this function will be called right after the command is created
+However, if the value is not pre-defined and can be obtained at runtime only, you can init its default value in **InitDefaultVariableValue** function, this function will be called right after the command is created
 ```csharp
 public override void InitDefaultVariableValue()
 {
