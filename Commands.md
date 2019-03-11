@@ -86,7 +86,8 @@ public int startHp = 1;
 public float movementSpeed = 10;
 public string playerName;
 ```
-// Put image here
+
+![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/setting_input.png)
 
 ### Checkbox
 Support Types: bool
@@ -95,6 +96,8 @@ Support Types: bool
 public bool invincibility = false;
 ```
 
+![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/setting_checkbox.png)
+
 ### Slider
 Support types: int, float, double, long with `[Range(min, max)]` attribute
 
@@ -102,6 +105,8 @@ Support types: int, float, double, long with `[Range(min, max)]` attribute
 [Range(1, 20)]
 public int startHp = 1;
 ```
+
+![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/setting_slider.png)
 
 ### Dropdown
 Support types: Enum (default). string, int, float, double, long with `[Dropdown(optionsFunctionName)]` attribute
@@ -116,6 +121,8 @@ public enum SearchType
 
 public SearchType searchType;
 ```
+
+![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/setting_dropdown.png)
 
 For other types than enum, you need to define a function that return an array of options and pass the function name to **Dropdown** attribute
 ```csharp
