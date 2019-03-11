@@ -51,6 +51,21 @@ public class RestartGameCommand : Command
 
 As simple commands have no input, it will be executed when you tap on the command in Command View. On the other hand, a Command Detail View will be opened when taping on a complex command.
 
+## Add Custom buttons
+Normally there is only one button at the bottom right corner to execute the command, however you might want to add another button to Command View. You can do that with `[Button]` attribute
+
+```
+[Button(category = "Action", icon = "share")]
+void Share()
+{
+
+}
+```
+
+- category: is the group that this button belongs
+- icon: the name of icon that will be used for this button. The list of available icons can be found in **Assets/Mobile Consoles/Assets/AssetConfig.asset/Sprites**
+
+Please note that the function name is also the button name.
 
 # Variables in depth
 By default, any **primitive public variable** will be exposed on the tool
