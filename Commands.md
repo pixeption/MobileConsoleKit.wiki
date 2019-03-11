@@ -54,7 +54,7 @@ As simple commands have no input, it will be executed when you tap on the comman
 ## Add Custom buttons
 Normally there is only one button at the bottom right corner to execute the command, however you might want to add another button to Command View. You can do that with `[Button]` attribute
 
-```
+```csharp
 [Button(category = "Action", icon = "share")]
 void Share()
 {
