@@ -176,3 +176,32 @@ void UpdateBackgroundTransparency()
 **Note**: As mentioned above, the variable will be loaded automatically after the command is created, thus the OnValueChanged function will be called too so the game will update the state of current settings
 
 As **VariableAttribute** is introduced to reduce the pain of duplicated code in the version 1.0, **OnVariableValueLoaded** and **OnValueChanged(string varName)** have been deprecated. These functions still work but you should use **VariableAttribute** instead
+
+
+## Commands with Zenject
+As Zenject is becoming more and more popular with Unity developers, you might want to use Zenject with commands. Here is how:
+```csharp
+using MobileConsole;
+
+void OnInitialized()
+{
+    // Check if commands have been created
+    if (LogConsole.IsCommandsCreated())
+    {
+        OnCommandCreated(LogConsole.GetCommands());
+    }
+    else
+    {
+        LogConsole.OnCommandsCreated += OnCommandCreated;
+    }
+}
+
+void OnCommandCreated(List<Command> commands)
+{
+    foreach (var command in commands)
+    {
+        Container.Inject(command);
+    }
+}
+
+```
