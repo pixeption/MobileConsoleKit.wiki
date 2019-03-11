@@ -10,7 +10,7 @@ This command will show most of information of app and device. You can share it v
 This command show which data has been downloaded or written to persistent data folder, you can even inspect it if it's a text or image file.
 You can share one or multiple files via Native Share
 
-![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/persistent_data_inspector.png) ![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/text_inspector.png)
+![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/persistent_data_inspector.png)![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/text_inspector.png)
 
 
 ## Player Prefs Inspector
@@ -27,7 +27,7 @@ There are 3 types of search:
 - Tag: Please note that when searching with Tag, the **Ignore Case** value has no effect as Unity doesn't allow that
 - Component: This will compare your search string with the full qualifier class name of the MonoBehaviour class. For example if you have a class named GameEngine.PlayerController, search for string player will return all the objects that have this component
 
-![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/search_game_object.png) ![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/search_game_object_result.png)
+![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/search_game_object.png)![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/search_game_object_result.png)
 
 
 When you have the result, you can inspect the GameObject components, even private values will be shown here
