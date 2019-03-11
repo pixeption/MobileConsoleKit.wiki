@@ -1,10 +1,17 @@
 When in development, you may want to do lots of thing on your device without rebuilding or reinstalling like clear all saved data, add items, make player invincible ... You can create your own commands for that
 
 There are 2 types of command:
-- **Setting Command**: Used for quick settings (Show/hide FPS text, Enable/Disable Player Invincible, Change player damage ...)
-- **Executable Command**: Used for more complex actions which can be executed with inputs (Reset level, Add items, Prints out inventory ...)
+## Setting Command
+Used for quick settings (Show/hide FPS text, Enable/Disable Player Invincible, Change player damage ...)
 
-Both Setting and Executable Command are shared the same class, thus most of their behaviours are the same, the only difference is **Execute** function do nothing on Setting Command
+![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/setting_view.png)
+
+## Executable Command
+Used for more complex actions which can be executed with inputs (Reset level, Add items, Prints out inventory ...)
+
+![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/command_view.png) ![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/search_game_object.png)
+
+> Both Setting and Executable Command are shared the same class, thus most of their behaviours are the same, the only difference is **Execute** function do nothing on Setting Command
 
 # Define a setting command
 To create a setting command, you need to create a class that inherits from Command and add `[SettingCommand(name = "name")]` above it.
