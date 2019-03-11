@@ -2,6 +2,7 @@ Mobile Console uses Native Share (iOS & Android) so you can choose any services 
 
 ## Share a single log
 To share a single log: click on the log to view its detail > click on the share button at the bottom right corner.
+![]([](https://github.com/pixeption/MobileConsoleKit/blob/master/images/share_1.png))![]([](https://github.com/pixeption/MobileConsoleKit/blob/master/images/share_2.png))
 
 ## Share all log
 You can access the share log view by clicking on the share button. 
