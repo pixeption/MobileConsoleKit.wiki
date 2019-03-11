@@ -7,8 +7,8 @@ Log is a wrapper class for UnityEngine.Debug which uses **[Conditional]** attrib
 - `Log.Exception`
 
 For convenience, the `Log` class doesn't have namespace so you can use it anywhere without using namespace. However there might be a chance that the Log class will be conflicted with other frameworks, in that case please follow these steps:
-- Delete Log.dll under Assets/Mobile Console/Plugin/Log.dll
-- Unzip Log.cs.zip source file
+- Delete **Log.dll** under **Assets/Mobile Console/Plugin/Log.dll**
+- Unzip **Log.cs.zip** source file
 - Using Visual Studio to create a new library, the library dependencies are **Console.dll**, **UnityEngine** and **System**)
 - From there, you can rename the class or put it in namespace. It's your choice
 
