@@ -1,4 +1,4 @@
-### [Basic](https://github.com/pixeption/MobileConsoleKit/wiki/)
+### Basic
 - [Enable/Disable Console](https://github.com/pixeption/MobileConsoleKit/wiki/Enable-Console)
 - [Tool Overview](https://github.com/pixeption/MobileConsoleKit/wiki)
 - [Log Channel](https://github.com/pixeption/MobileConsoleKit/wiki/Log-Channel)
