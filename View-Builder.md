@@ -104,8 +104,13 @@ public PlayerPrefsViewBuilder()
 }
 ```
 
+The category node has 3 special properties:
+- **icon** (string): the name of the icon
+- **iconColor** (UnityEngine.Color): override the color of icon, normally the color is set in **AssetConfig**
+- **iconClose** (string): the icon for closed state (collapse)
+
 ### Button
-Add a button to a parent node with an action:
+Add a button to a parent node with an action, the button has **icon** and **iconColor** properties similar to **CategoryNodeView**
 - `GenericNodeView AddButton(string name, GenericNodeView.Callback callback)`
 - `GenericNodeView AddButton(string name, string icon, GenericNodeView.Callback callback)`
 - `GenericNodeView AddButton(string name, GenericNodeView.Callback callback, Node parentNode)`
