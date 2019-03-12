@@ -2,7 +2,7 @@ Mobile Console Kit comes with a few built-in commands that may help you identify
 
 ![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/command_view.png)
 
-## App and device info
+## [App and Device Infos](#app-and-device-infos)
 This command will show most of information of app and device. You can share it via the share button at the bottom right corner. These information will be added when you share log by default
 
 ![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/app_and_device_info.png?s=200)
