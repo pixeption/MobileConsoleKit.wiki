@@ -9,3 +9,4 @@ In case you want to enable/disable Mobile Console Kit programmatically, you can 
 #### What does the tool really do when you enable it?
 - Add **LogConsole** scene to build setting, so it can be loaded at runtime
 - Add **DebugLog** define symbol to your project
+- Enable **Development Build** so the tool can get stacktraces
