@@ -152,7 +152,10 @@ Normally, you can define default value of variable by define and assign it
 public float _backgroundTransparency = 1.0f;
 ```
 
-However, if the value is not pre-defined and can be obtained at runtime only, you can init its default value in **InitDefaultVariableValue** function, this function will be called right after the command is created
+However, if the value can not be pre-defined and can be obtained only at runtime, you can init its default value in **InitDefaultVariableValue** function, this function will be called right after the command is created and before the command loads saved variable value (if it was saved before). 
+
+Note that if a variable has been saved before, its value will be overriden by saved value.
+
 ```csharp
 public override void InitDefaultVariableValue()
 {
@@ -167,12 +170,25 @@ public override void InitDefaultVariableValue()
 }
 ```
 
+## OnVariableValueLoaded
+This function will be called right after the command loads saved variable value (if it was saved before). You can do the initialization for your system here to ensure it has all new data (loaded from PlayerPref)
+
+```csharp
+public override void OnVariableValueLoaded()
+{
+	// Init your system here or override the data
+}
+```
+
 ## Variable value
 For convenience:
 - Variable value will be saved automatically to PlayerPrefs when it's changed
 - Variable value will be loaded automatically after the command is created
 
-## Handle when value changed
+## Handle when a variable value has changed
+There are 2 ways to handle this, each one has its own cons and pros based on the situation. You can choose which one you want or both of them
+
+### Using `VariableAttribute`
 To handle on value changed, you need to add `VariableAttribute` to the variable and indicate the function name that will be called when the value is changed.
 
 ```csharp
@@ -187,10 +203,37 @@ void UpdateBackgroundTransparency()
 }
 ```
 
-**Note**: As mentioned above, the variable will be loaded automatically after the command is created, thus the OnValueChanged function will be called too so the game will update the state of current settings
+**Note**: As mentioned above, the variable will be loaded automatically after the command is created, thus the **OnValueChanged** function will be called too so the game will update the state of current settings
 
 As **VariableAttribute** is introduced to reduce the pain of duplicated code in the version 1.0, **OnVariableValueLoaded** and **OnValueChanged(string varName)** have been deprecated. These functions still work but you should use **VariableAttribute** instead
 
+### Using `OnValueChanged(string varName)`
+Override the function to handle when a variable value has changed, all changes will be called here
+
+```csharp
+public override void OnValueChanged(string varName)
+{
+	if (varName == "_backgroundTransparency")
+	{
+		// Update backgroudn transparency
+	}
+}
+```
+
+## Get Command Instance
+There might be case that you want to set a command values from you game. Example there is a PlayerSettingCommand, but the Player instance only exist when enter in-game scene, then you can get the command and set its values directly. 
+
+Please note that you have to update the command logic by yourself, the Console doesn't aware of these changes
+
+```csharp
+void OnMainGameSceneLoaded()
+{
+	Player player = GameManager.GetPlayer();
+	PlayerSettingCommand command = LogConsole.GetCommand<PlayerSettingCommand>();
+	command.hp = player.hp;
+	command.attackDmg = player.attackDmg;
+}
+```
 
 ## Commands with Zenject
 As Zenject is becoming more and more popular with Unity developers, you might want to use Zenject with commands. Here is how:
