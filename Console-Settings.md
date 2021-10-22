@@ -1,6 +1,6 @@
 You can customize the console setting by navigating to **Assets/Mobile Console/Resources/LogConsoleSettings.asset**
 
-![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/console_settings.png)
+![](https://i.imgur.com/84FIb4P.png)
 
 #### Startup
 - **Auto Startup**: By default, Mobile Console Kit load LogConsole scene automatically, you can use the below code in case you want to load it later:
