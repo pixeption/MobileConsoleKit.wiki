@@ -4,12 +4,12 @@ There are 2 types of command:
 ## Setting Command
 Used for quick settings (Show/hide FPS text, Enable/Disable Player Invincible, Change player damage ...)
 
-![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/setting_view.png)
+![](https://i.imgur.com/Rc0TGhi.png)
 
 ## Executable Command
 Used for more complex actions which can be executed with inputs (Reset level, Add items, Prints out inventory ...)
 
-![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/command_view.png) ![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/search_game_object.png)
+![](https://i.imgur.com/Y8flnun.png) ![](https://i.imgur.com/9MdWDND.png)
 
 > Both Setting and Executable Command are shared the same class, thus most of their behaviours are the same, the only difference is **Execute** function do nothing on Setting Command
 
@@ -87,7 +87,7 @@ public float movementSpeed = 10;
 public string playerName;
 ```
 
-![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/setting_input.png)
+![](https://i.imgur.com/w0CWsRg.png)
 
 ### Checkbox
 Support Types: bool
@@ -96,7 +96,7 @@ Support Types: bool
 public bool invincibility = false;
 ```
 
-![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/setting_checkbox.png)
+![](https://i.imgur.com/wwHEIWo.png)
 
 ### Slider
 Support types: int, float, double, long with `[Range(min, max)]` attribute
@@ -106,7 +106,7 @@ Support types: int, float, double, long with `[Range(min, max)]` attribute
 public int startHp = 1;
 ```
 
-![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/setting_slider.png)
+![](https://i.imgur.com/vVNYNNB.png)
 
 ### Dropdown
 Support types: Enum (default). string, int, float, double, long with `[Dropdown(optionsFunctionName)]` attribute
@@ -122,7 +122,7 @@ public enum SearchType
 public SearchType searchType;
 ```
 
-![](https://github.com/pixeption/MobileConsoleKit/blob/master/images/setting_dropdown.png)
+![](https://i.imgur.com/HdPfeWd.png)
 
 For other types than enum, you need to define a function that return an array of options and pass the function name to **Dropdown** attribute
 ```csharp
