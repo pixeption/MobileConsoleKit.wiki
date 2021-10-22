@@ -8,7 +8,7 @@ To share a single log: click on the log to view its detail > click on the share 
 ## Share all log
 You can access the share log view by clicking on the share button.
 
-![](https://i.imgur.com/XrLSvtd.png) ![](https://githhttps://i.imgur.com/LQ0wEzE.png)
+![](https://i.imgur.com/XrLSvtd.png) ![](https://i.imgur.com/LQ0wEzE.png)
 
 From here you can choose which type of log you want to share, including stack trace or not, share all log or just using current filter.
 
